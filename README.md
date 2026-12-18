@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v2.0.30** — 2026-12-17
+  - CarbonCopy now checks your license, sends bug reports and sends usage info through KVRNL's own servers at kvrnl.io.
+  - Nothing changes in how you use it. Your license, your settings and your backups all carry on exactly as before.
+
 **v2.0.29** — 2026-11-10
   - CarbonCopy now rests when nothing has changed. It used to re-check every folder against every drive every half hour, which on a large backup meant it never stopped working. Your changes are still copied the moment you save them.
   - If something could not be copied straight away (a drive was unplugged, a file was in use), only that folder is checked again, and a file that was in use is retried by itself.
@@ -90,10 +94,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 **v2.0.26** — 2026-09-26
   - CarbonCopy can now share basic usage info with KVRNL: which features get used, a daily count of files backed up, and what kind of PC it runs on. It's linked to your license key and never includes your files, their names or folder paths.
   - Crash reports and usage info share one switch in Settings, under General.
-
-**v2.0.25** — 2026-09-25
-  - CarbonCopy can now send KVRNL a short report when it runs into an error it didn't expect, so problems get fixed faster. File paths and email addresses are removed first, and nothing from inside your files is ever included. You can switch this off in Settings, under General.
-  - License checks now also say which version of CarbonCopy and Windows is asking, so KVRNL can see which versions are in use and spot keys being misused.
 
 Full history → **[kvrnl.io/changelog/carbon-copy](https://kvrnl.io/changelog/carbon-copy/)**
 

@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v2.0.31** — 2026-12-17
+  - If a license is withdrawn for breaking the terms, CarbonCopy can now remove itself from that PC after showing a clear notice. It never touches your backups or your own files.
+  - Uninstalling CarbonCopy now also removes its start-with-Windows entry.
+
 **v2.0.30** — 2026-12-17
   - CarbonCopy now checks your license, sends bug reports and sends usage info through KVRNL's own servers at kvrnl.io.
   - Nothing changes in how you use it. Your license, your settings and your backups all carry on exactly as before.
@@ -90,10 +94,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 **v2.0.27** — 2026-09-26
   - Fixed a behind-the-scenes error that could happen after your PC woke from sleep or lost its internet connection for a moment. Backups were never affected.
-
-**v2.0.26** — 2026-09-26
-  - CarbonCopy can now share basic usage info with KVRNL: which features get used, a daily count of files backed up, and what kind of PC it runs on. It's linked to your license key and never includes your files, their names or folder paths.
-  - Crash reports and usage info share one switch in Settings, under General.
 
 Full history → **[kvrnl.io/changelog/carbon-copy](https://kvrnl.io/changelog/carbon-copy/)**
 

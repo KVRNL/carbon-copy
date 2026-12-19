@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v2.0.32** — 2026-12-18
+  - CarbonCopy has a fresh look that matches every other KVRNL app. Your folders, drives and settings are exactly as you left them.
+
 **v2.0.31** — 2026-12-17
   - If a license is withdrawn for breaking the terms, CarbonCopy can now remove itself from that PC after showing a clear notice. It never touches your backups or your own files.
   - Uninstalling CarbonCopy now also removes its start-with-Windows entry.
@@ -91,9 +94,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Fixed automatic updates that could quietly fail while a backup was running, leaving CarbonCopy closed until your next sign-in and the backup behind. An update now waits for CarbonCopy to finish closing before it installs.
   - The activity list no longer slows your PC down during a very large backup.
   - Files removed from a backup now stay in its Recycle Bin for 7 days by default (it was 90). You can change this in Settings.
-
-**v2.0.27** — 2026-09-26
-  - Fixed a behind-the-scenes error that could happen after your PC woke from sleep or lost its internet connection for a moment. Backups were never affected.
 
 Full history → **[kvrnl.io/changelog/carbon-copy](https://kvrnl.io/changelog/carbon-copy/)**
 
